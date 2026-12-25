@@ -1,35 +1,32 @@
-# Hi,This is Ramiz Raza 👋
+Hi,This is Ramiz Raza 👋
 
-### Computer Science Student 
+Computer Science Student 
 
 I'm interested in programming, problem-solving, Data Structures & Algorithms, and building software systems.
 
-### Currently Learning
-- C and C++
-- Data Structures & Algorithms
+💻 Skills & Fundamentals
+- Languages: C, C++
+- Core CS:Data Structures & Algorithms , Operating Systems
+- Tools: Git, GitHub, Linux, VS Code
+
+📚 Currently Learning
+- Backend Development
+- SQL & Database Management
+- Computer Networks
 - Object-Oriented Programming
-- Computer Science Fundamentals
+- Advanced DSA
 
-### Current Project 🚀
+🚀 Projects
+Mini Redis — C++
 
-**Mini Redis in C++**
+Building an in-memory key-value database from scratch to explore data structures, hashing, networking and database internals.
 
-Building a lightweight, in-memory key-value database from scratch to understand hashing, data structures, networking, and database fundamentals.
+🧩 Problem Solving
+- LeetCode
+- Codeforces
 
-### Tech Stack
-- **Languages:** C, C++
-- **Tools:** Git, GitHub, VS Code
-- **Environment:** Linux
-
-### Career Goals
-- Strengthen problem-solving skills.
-- Build meaningful software projects.
-- Prepare for software engineering internships.
-- Learn how real-world systems work internally.
-
----
-
-*Learning by building, one project at a time.*
+🎯 Goals
+Building strong engineering fundamentals and developing practical software projects while preparing for software engineering internships.
 
 <!--
 **raza-ramiz/raza-ramiz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
