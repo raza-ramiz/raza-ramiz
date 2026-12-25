@@ -21,9 +21,10 @@ Mini Redis — C++
 
 Building an in-memory key-value database from scratch to explore data structures, hashing, networking and database internals.
 
-🧩 Problem Solving
-- LeetCode
-- Codeforces
+### 🧩 Competitive Programming
+
+- [LeetCode](https://leetcode.com/u/ramiz32/) — Problem Solving
+- [Codeforces](https://codeforces.com/profile/ramiz32) — Competitive Programming
 
 🎯 Goals
 Building strong engineering fundamentals and developing practical software projects while preparing for software engineering internships.
